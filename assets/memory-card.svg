@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
 <title id="title">Contribution memory card</title>
-<desc id="desc">166 active days and 6116 contributions, 2025-12-21 to 2026-12-25. Deeper lilac means more contributions.</desc>
+<desc id="desc">167 active days and 6147 contributions, 2025-12-21 to 2026-12-26. Deeper lilac means more contributions.</desc>
 <path d="M16 8 H830 L888 66 V284 a10 10 0 0 1 -10 10 H16 a10 10 0 0 1 -10 -10 V18 a10 10 0 0 1 10 -10 Z" fill="#e9e4f1" stroke="#cfc6de" stroke-width="2"/>
 <rect x="848" y="92" width="30" height="8" rx="3" fill="#d6cde4"/>
 <rect x="848" y="110" width="30" height="8" rx="3" fill="#d6cde4"/>
@@ -381,6 +381,7 @@
 <rect x="780.0" y="95.0" width="10.6" height="16" rx="3" fill="#ece8ef"><title>2026-12-22: 0 contributions</title></rect>
 <rect x="780.0" y="116.5" width="10.6" height="16" rx="3" fill="#ece8ef"><title>2026-12-23: 0 contributions</title></rect>
 <rect x="780.0" y="138.0" width="10.6" height="16" rx="3" fill="#dacfe8"><title>2026-12-24: 19 contributions</title></rect>
-<rect x="780.0" y="159.5" width="10.6" height="16" rx="3" fill="#dacfe8"><title>2026-12-25: 4 contributions</title></rect>
-<text x="40" y="266" font-family="ui-monospace, Menlo, monospace" font-size="26" fill="#776d88">166 days saved · 6116 blocks</text>
+<rect x="780.0" y="159.5" width="10.6" height="16" rx="3" fill="#dacfe8"><title>2026-12-25: 26 contributions</title></rect>
+<rect x="780.0" y="181.0" width="10.6" height="16" rx="3" fill="#dacfe8"><title>2026-12-26: 9 contributions</title></rect>
+<text x="40" y="266" font-family="ui-monospace, Menlo, monospace" font-size="26" fill="#776d88">167 days saved · 6147 blocks</text>
 </svg>
